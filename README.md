@@ -1,1 +1,1 @@
-# House-Price-Data-Mining
+# Telco-customer-churn-Data-Mining
